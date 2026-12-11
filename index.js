@@ -158,7 +158,7 @@ app.use(async (req, res, next) => {
 
 app.get('/', (req, res) => res.send('PsychologyCare Backend Server is Running!'));
 
-// ==================== PSYCHOLOGIST / LAWYER PROFILE ROUTES ====================
+
 
 const handlePostProfile = async (req, res) => {
     try {
